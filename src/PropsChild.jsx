@@ -1,4 +1,4 @@
-import Props from './props'
+import Props from './Props'
 // const PropsChild =(props)=>{
 //     console.log(props)
 //     let {myname,myage}=props
