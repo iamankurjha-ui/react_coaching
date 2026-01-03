@@ -1,14 +1,17 @@
-import Navbar from './Navbar.jsx';
-import './App.css'
-import './footer.jsx'
-const App = () => {
+import './Tailwind.css';
+import Card from "./Card";
+
+function App() {
   return (
-    <div>
-      <Navbar />
-      <h1 id='h1'>Hello World</h1>
-      <p>Welcome to my React application!</p>
-      <p>this is footer </p>
+    <div className="min-h-screen flex justify-center items-center bg-gray-100">
+      <Card
+        title="React + Tailwind"
+        description="Build modern UI components using Tailwind CSS and React props."
+        image="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+        buttonText="Learn More"
+      />
     </div>
   );
-};
+}
+
 export default App;
