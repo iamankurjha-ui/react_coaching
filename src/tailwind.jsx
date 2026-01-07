@@ -3,6 +3,7 @@ import './tailwind.css'
 
 const Tailwind = () => {
   return (
+    
     <div className='flex justify-center items-center border-2 border-red-500'>
         <h1 className='text-amber-200'>Tailwind CSS</h1>
         <br />

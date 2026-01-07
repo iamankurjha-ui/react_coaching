@@ -1,10 +1,13 @@
-let Footer=()=>{
-    return(
-        <div>
-            <h2>this is a footer </h2>
-        </div>
-    )
+import React from "react";
+import './Tailwind.css';
 
+const Footer = () => {
+    return (
+        <footer className="bg-blue-600 p-4 mt-8">
+            <div className="container mx-auto text-center text-white">
+                Footer
+            </div>
+        </footer>
+    );
 }
-
-export{Footer}
+export default Footer;
